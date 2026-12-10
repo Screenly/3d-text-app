@@ -31,7 +31,8 @@ settings:
       Set the background color using a hex color code. Defaults to black if not specified.
   sentry_dsn:
     type: secret
-    title: Sentry Client Key
+    title: Sentry DSN
     optional: true
     is_global: true
-    help_text: Sentry Client Key from Sentry SDK for error capturing.
+    help_text: |
+      Enter your Sentry DSN to enable error tracking and monitoring.
